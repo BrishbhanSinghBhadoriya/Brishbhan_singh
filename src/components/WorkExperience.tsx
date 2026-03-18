@@ -4,98 +4,113 @@ import React from "react";
 import ScrollReveal from "./ScrollReveal";
 
 type ExperienceItem = {
-  title: string;
+  company: string;
+  role: string;
+  duration: string;
   description: string;
   image: string;
 };
 
 const experienceItems: ExperienceItem[] = [
   {
-    title: "CIB on the Mobile",
+    company: "Unifost Education Private Limited",
+    role: "Full Stack Developer",
+    duration: "2025 - Present",
     description:
-      "Your end‑to‑end product experience journey for an amazing digital experience.",
-    image: "/images/work-expriences-1.png",
+      "Worked on building a full-fledged EdTech platform using React, Next.js, Node.js, and MongoDB. Developed responsive UI, authentication system, and handled backend APIs for lead management.",
+    image: "/images/unifost.jpeg",
   },
   {
-    title: "CIB on the Mobile",
+    company: "Frontend Development",
+    role: "React / Next.js Developer",
+    duration: "Project Work",
     description:
-      "Your end‑to‑end product experience journey for an amazing digital experience.",
-    image: "/images/work-expriences-2.png",
+      "Designed and developed dynamic, responsive UI components using React, Tailwind CSS, and Next.js with focus on performance and SEO optimization.",
+    image: "/images/unifost.jpeg",
   },
   {
-    title: "CIB on the Mobile",
+    company: "Backend Development",
+    role: "Node.js / Spring Boot",
+    duration: "Project Work",
     description:
-      "Your end‑to‑end product experience journey for an amazing digital experience.",
-    image: "/images/work-expriences-3.png",
+      "Built REST APIs, handled authentication using JWT, and managed MongoDB database integration for scalable backend systems.",
+    image: "/images/unifost.jpeg",
   },
   {
-    title: "CIB on the Mobile",
+    company: "Database Management",
+    role: "MongoDB / MySQL",
+    duration: "Hands-on Experience",
     description:
-      "Your end‑to‑end product experience journey for an amazing digital experience.",
-    image: "/images/work-expriences-4.png",
+      "Worked with MongoDB Atlas and MySQL for data storage, schema design, and performance optimization in real-world applications.",
+    image: "/images/unifost.jpeg",
   },
 ];
 
 const WorkExperience = () => {
   return (
-    <section id="about" className="relative py-24">
-      {/* glow effect */}
+    <section id="experience" className="relative py-24">
+      {/* Glow Effect */}
       <div
-        className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2  w-[90vw] sm:w-[760px] md:w-[1000px] h-[280px] sm:h-[380px] md:h-[520px] opacity-40 blur-3xl"
+        className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 w-[90vw] sm:w-[760px] md:w-[1000px] h-[280px] sm:h-[380px] md:h-[520px] opacity-40 blur-3xl"
         style={{
           background:
-            "radial-gradient(60% 60% at 50% 0%, rgba(168,85, 247, 0.6) 0%, rgba(126,34, 206, 0.0) 70%)",
+            "radial-gradient(60% 60% at 50% 0%, rgba(168,85,247,0.6) 0%, rgba(126,34,206,0.0) 70%)",
         }}
       />
+
       <div>
-        <h3 className="text-2xl md:text-3xl font-semibold text-white/90 mb-8">
-          Work Exprience
+        <h3 className="text-2xl md:text-3xl font-semibold text-white/90 mb-10 text-center">
+          My Work Experience
         </h3>
 
-        <ScrollReveal stagger={0.15} className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-7 md:gap-8">
+        <ScrollReveal
+          stagger={0.15}
+          className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8"
+        >
           {experienceItems.map((item, index) => (
             <article
               key={index}
-              className="group relative overflow-hidden rounded-2xl p-5 sm:p-6 md:p-7 bg-[#140a26] border border-[#2f1c55] shadow-[0_10px_40px_rgba(113, 39, 186, 0.25)] transition-all duration-300 hover:-translate-y-1 md:-translate-y-2 hover:border-[#7c3aed]/60 hover:shadow-[0_20px_60px_rgba(113, 39, 186, 0.40)]"
+              className="group relative overflow-hidden rounded-2xl p-6 bg-[#140a26] border border-[#2f1c55] shadow-[0_10px_40px_rgba(113,39,186,0.25)] transition-all duration-300 hover:-translate-y-2 hover:border-[#7c3aed]/60 hover:shadow-[0_20px_60px_rgba(113,39,186,0.40)]"
             >
-              {/* card gradient */}
+              {/* Gradient */}
               <div
-                className="pointer-events-none absolute inset-0 rounded-2xl  opacity-70 transition-opacity duration-300 group-hover:opacity-90"
+                className="absolute inset-0 rounded-2xl opacity-70 group-hover:opacity-90 transition-opacity"
                 style={{
                   background:
-                    "radial-gradient(120% 80% at 80% 10%, rgba(125,58, 242, 0.35) 0%, rgba(126,58, 242, 0.15) 25%), rgba(18, 8, 36, 0) 60%",
+                    "radial-gradient(120% 80% at 80% 10%, rgba(125,58,242,0.35) 0%, rgba(126,58,242,0.15) 25%), rgba(18, 8, 36, 0) 60%",
                 }}
-              ></div>
+              />
 
-              <div className="relative  flex flex-col sm:flex-row items-center sm:items-start gap-4 sm:gap-6 md:gap-8">
-                {/* icon */}
-                <div className="relative shrink-0 w-16 h-16 sm:size-20 md:size-24 transition-transform duration-300 group-hover:-translate-y-1">
+              <div className="relative flex gap-5 items-start">
+                {/* Image */}
+                <div className="relative w-16 h-16 sm:w-20 sm:h-20 shrink-0">
                   <Image
                     src={item.image}
-                    alt={item.title}
+                    alt={item.company}
                     fill
-                    className="object-contain drop-shadow-[0_8px_24px_rgba(113, 39, 186, 0.35)]"
-                    priority
+                    className="object-contain"
                   />
                 </div>
 
-                {/* text content */}
+                {/* Content */}
                 <div>
-                  <h4 className="text-base sm:text-lg md:text-xl font-semibold text-white mt-4 mb-2">
-                    {" "}
-                    {item.title}
+                  <h4 className="text-lg font-semibold text-white">
+                    {item.role}
                   </h4>
-                  <p className="mt-2 text-xs md:text-sm text-white/60 max-w-sm mx-auto sm:mx-0">
+
+                  <p className="text-sm text-purple-400">
+                    {item.company}
+                  </p>
+
+                  <p className="text-xs text-white/50 mt-1">
+                    {item.duration}
+                  </p>
+
+                  <p className="mt-3 text-sm text-white/70">
                     {item.description}
                   </p>
-                  <div className="mt-4 flex justify-center sm:justify-start">
-                    <Link
-                      href="#"
-                      className="inline-flex items-center text-[11px] md:text-xs px-4 py-1.5 rounded-full bg-[#1a0c2e] border border-[#3e1d6d] text-white/80 hover:text-white hover:border-[#a855f7] hover:bg-[#220e3d] transition-colors"
-                    >
-                      Learn More
-                    </Link>
-                  </div>
+
+                 
                 </div>
               </div>
             </article>

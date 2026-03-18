@@ -15,7 +15,7 @@ const HereSection = () => {
           <div className="relative flex justify-center md:justify-end">
             <div className="pointer-events-none absolute -inset-12 md:-inset-24 rounded-full bg-linear-to-b from-[#7c3aed] vai-[#6d28d9]/30 to-transparent blur-3xl opacity-90"></div>
             <div className="relative">
-                <Image src="/images/Brishbhan.png" alt="avatar image" width={240} height={240} className="relative" priority/>
+                <Image src="/images/brishbhan2.png" alt="avatar image" width={240} height={240} className="relative" priority/>
 
                 {/* small greeting with curve arrow */}
                 <div  className="select-none pointer-events-none absolute -top-8 -right-6 md:-top-16 md:-right-40 text-xs text-white/70">
